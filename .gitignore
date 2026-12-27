@@ -1,0 +1,13 @@
+# Exclude markdown docs, PDFs, Word docs, dependencies, and secrets
+*.md
+*.pdf
+*.docx
+vendor/
+node_modules/
+.env
+.env.*
+!.env.example
+*.sqlite*
+.phpunit.result.cache
+storage/*.key
+storage/logs/*.log
