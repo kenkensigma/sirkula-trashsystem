@@ -1,5 +1,6 @@
 # Exclude markdown docs, PDFs, Word docs, dependencies, and secrets
 *.md
+!/README.md
 *.pdf
 *.docx
 vendor/
